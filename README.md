@@ -153,7 +153,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Khanasjad27/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/Khanasjad27/LeetCode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Khanasjad27/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
-| [0435-non-overlapping-intervals](https://github.com/Khanasjad27/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Khanasjad27/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Khanasjad27/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Khanasjad27/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -194,7 +193,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Khanasjad27/LeetCode/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Khanasjad27/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Khanasjad27/LeetCode/tree/master/0242-valid-anagram) |
-| [0435-non-overlapping-intervals](https://github.com/Khanasjad27/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Khanasjad27/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Khanasjad27/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Backtracking
@@ -256,7 +254,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Khanasjad27/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Khanasjad27/LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Khanasjad27/LeetCode/tree/master/0152-maximum-product-subarray) |
-| [0435-non-overlapping-intervals](https://github.com/Khanasjad27/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0887-super-egg-drop](https://github.com/Khanasjad27/LeetCode/tree/master/0887-super-egg-drop) |
 | [0907-sum-of-subarray-minimums](https://github.com/Khanasjad27/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Khanasjad27/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -380,7 +377,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Khanasjad27/LeetCode/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/Khanasjad27/LeetCode/tree/master/0402-remove-k-digits) |
-| [0435-non-overlapping-intervals](https://github.com/Khanasjad27/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Khanasjad27/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Simulation
 |  |
